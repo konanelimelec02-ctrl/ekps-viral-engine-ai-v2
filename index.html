@@ -1,0 +1,101 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#111111">
+  <meta name="description" content="EKPS VIRAL ENGINE AI — plateforme intelligente de création et d'optimisation de contenus Facebook, par EK POINT SERVICES.">
+  <title>EKPS VIRAL ENGINE AI V2</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/styles.css">
+  <script src="/app.js" defer></script>
+</head>
+<body>
+  <div class="app-shell">
+    <aside class="sidebar" id="sidebar">
+      <a class="brand" href="#top" aria-label="EKPS VIRAL ENGINE AI accueil">
+        <span class="brand-mark">EK<span>PS</span></span>
+        <span class="brand-copy"><strong>VIRAL ENGINE</strong><small>ARTIFICIAL INTELLIGENCE</small></span>
+      </a>
+      <div class="workspace-label">ESPACE DE TRAVAIL</div>
+      <nav class="nav" aria-label="Navigation principale">
+        <a class="nav-link active" href="#dashboard"><span class="nav-icon">▦</span> Vue d'ensemble</a>
+        <a class="nav-link" href="#composer"><span class="nav-icon">✎</span> Créateur de contenu</a>
+        <a class="nav-link" href="#library"><span class="nav-icon">▤</span> Bibliothèque</a>
+        <a class="nav-link" href="#intelligence"><span class="nav-icon">◈</span> Intelligence virale</a>
+        <a class="nav-link" href="#publishing"><span class="nav-icon">◷</span> Programmation</a>
+        <a class="nav-link" href="#analytics"><span class="nav-icon">▥</span> Performances</a>
+      </nav>
+      <div class="sidebar-bottom">
+        <div class="sidebar-note"><span class="pulse"></span><div><strong>Version 2.0 — Fondation</strong><small>Modules en cours d'installation</small></div></div>
+        <div class="sidebar-signature">CONÇU ET DÉVELOPPÉ PAR<br><strong>EK POINT SERVICES</strong></div>
+      </div>
+    </aside>
+
+    <main class="main" id="top">
+      <header class="topbar">
+        <button class="menu-button" id="menuButton" aria-label="Ouvrir le menu">☰</button>
+        <div class="breadcrumb">EKPS <span>/</span> <strong>Tableau de bord</strong></div>
+        <div class="top-actions"><span class="platform-pill"><span class="facebook-dot">f</span> Facebook uniquement</span><span class="avatar">EK</span></div>
+      </header>
+
+      <section class="content" id="dashboard">
+        <div class="welcome-row">
+          <div><div class="eyebrow">CENTRE DE PILOTAGE · V2.0</div><h1>Fais grandir ta <span>portée.</span></h1><p class="subheading">Crée, organise et optimise tes contenus Facebook depuis un seul espace.</p></div>
+          <a class="button button-primary" href="#composer"><span>＋</span> Nouvelle publication</a>
+        </div>
+
+        <div class="status-banner" id="statusBanner" role="status">
+          <span class="status-symbol">!</span><div><strong>Configuration à terminer</strong><p>Le tableau de bord est installé. Connecte la base D1 et la clé administrateur pour activer l'enregistrement des brouillons.</p></div><span class="status-tag">INSTALLATION</span>
+        </div>
+
+        <div class="section-heading"><div><h2>Vue d'ensemble</h2><p>Les indicateurs seront alimentés par tes données réelles.</p></div><span class="updated-label" id="lastUpdated">Connexion en vérification…</span></div>
+        <div class="stats-grid">
+          <article class="stat-card"><div class="stat-top"><span>Publications</span><span class="stat-icon">▤</span></div><strong id="statTotal">—</strong><small>Total enregistré</small></article>
+          <article class="stat-card"><div class="stat-top"><span>Brouillons</span><span class="stat-icon">✎</span></div><strong id="statDrafts">—</strong><small>À finaliser</small></article>
+          <article class="stat-card"><div class="stat-top"><span>Programmées</span><span class="stat-icon">◷</span></div><strong id="statScheduled">—</strong><small>En attente de publication</small></article>
+          <article class="stat-card"><div class="stat-top"><span>Publiées</span><span class="stat-icon">↗</span></div><strong id="statPublished">—</strong><small>Publications confirmées</small></article>
+        </div>
+
+        <div class="main-grid">
+          <section class="panel composer-panel" id="composer">
+            <div class="panel-heading"><div><div class="eyebrow">ATELIER DE CONTENU</div><h2>Créer une publication</h2><p>Prépare un brouillon Facebook et enregistre-le dans ta bibliothèque.</p></div><span class="panel-mark">✦</span></div>
+            <form id="postForm">
+              <label for="postTitle">Titre interne <span>FACULTATIF</span></label>
+              <input id="postTitle" name="title" maxlength="120" placeholder="Ex. Conseil business du lundi">
+              <div class="label-row"><label for="postContent">Contenu de la publication</label><span id="charCount">0 / 5 000</span></div>
+              <textarea id="postContent" name="content" maxlength="5000" rows="7" placeholder="Écris ici ton accroche, ton message et ton appel à l'action…" required></textarea>
+              <div class="form-footer"><div class="format-field"><label for="postFormat">Format</label><select id="postFormat" name="format"><option value="post">Publication classique</option><option value="reel">Reel (texte / script)</option><option value="story">Story</option></select></div><button class="button button-primary" id="saveDraft" type="submit">Enregistrer le brouillon <span>→</span></button></div>
+              <p class="form-feedback" id="formFeedback" aria-live="polite"></p>
+            </form>
+          </section>
+
+          <aside class="panel connection-panel" id="publishing">
+            <div class="eyebrow">CONNEXIONS & SÉCURITÉ</div><h2>État du système</h2><p class="panel-intro">Les services apparaîtront ici au fur et à mesure de leur configuration.</p>
+            <div class="connection-row"><span class="connection-icon">◉</span><div><strong>Cloudflare D1</strong><small id="dbStatus">En attente de configuration</small></div><span class="connection-state pending" id="dbBadge">À faire</span></div>
+            <div class="connection-row"><span class="connection-icon">⌑</span><div><strong>Clé administrateur</strong><small id="adminStatus">Non vérifiée</small></div><span class="connection-state pending" id="adminBadge">À faire</span></div>
+            <div class="connection-row"><span class="connection-icon facebook-dot">f</span><div><strong>Page Facebook</strong><small id="fbStatus">Connexion officielle à préparer</small></div><span class="connection-state pending" id="fbBadge">À faire</span></div>
+            <div class="key-entry"><label for="adminKey">Clé administrateur</label><input id="adminKey" type="password" autocomplete="off" placeholder="Saisis la clé configurée sur Cloudflare"><button class="button button-secondary" id="connectButton" type="button">Vérifier la connexion</button><small>La clé reste dans cette session de navigateur et n'est jamais affichée dans la page.</small></div>
+          </aside>
+        </div>
+
+        <section class="panel library-panel" id="library">
+          <div class="panel-heading library-heading"><div><div class="eyebrow">TES CONTENUS</div><h2>Derniers brouillons</h2><p>Les brouillons sauvegardés dans ta base de données apparaîtront ici.</p></div><span class="library-count" id="libraryCount">0 contenu</span></div>
+          <div class="empty-state" id="emptyState"><div class="empty-icon">✦</div><strong>Ta bibliothèque commence ici</strong><p>Enregistre ton premier brouillon pour le retrouver dans cet espace.</p></div>
+          <div class="post-list" id="postList"></div>
+        </section>
+
+        <section class="feature-grid" id="intelligence">
+          <article class="feature-card"><span class="feature-number">01</span><div class="feature-icon">⌁</div><h3>Intelligence virale</h3><p>Détection des sujets porteurs et recommandations éditoriales. Module à connecter à des sources fiables.</p><span class="coming-soon">PROCHAINE ÉTAPE</span></article>
+          <article class="feature-card"><span class="feature-number">02</span><div class="feature-icon">✧</div><h3>Assistant de rédaction</h3><p>Accroches, textes, appels à l'action et hashtags adaptés à ton audience.</p><span class="coming-soon">PROCHAINE ÉTAPE</span></article>
+          <article class="feature-card" id="analytics"><span class="feature-number">03</span><div class="feature-icon">↗</div><h3>Analyse des performances</h3><p>Suivi de la portée et des interactions à partir des données autorisées par Meta.</p><span class="coming-soon">PROCHAINE ÉTAPE</span></article>
+        </section>
+        <footer class="footer"><strong>EKPS VIRAL ENGINE AI V2</strong><span>Conçu et développé par <b>EK POINT SERVICES</b></span><small>La portée et la viralité ne sont jamais garanties. Les publications automatiques nécessiteront les autorisations officielles de Meta.</small></footer>
+      </section>
+    </main>
+  </div>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+</body>
+</html>

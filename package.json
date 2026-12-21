@@ -1,0 +1,15 @@
+{
+  "name": "ekps-viral-engine-ai-v2",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Plateforme de creation et d'optimisation de contenus Facebook par EK POINT SERVICES",
+  "scripts": {
+    "dev": "wrangler dev",
+    "deploy": "wrangler deploy",
+    "db:local": "wrangler d1 migrations apply DB --local",
+    "db:remote": "wrangler d1 migrations apply DB --remote"
+  },
+  "devDependencies": {
+    "wrangler": "^4.0.0"
+  }
+}
