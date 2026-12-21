@@ -1,5 +1,5 @@
 name = "ekps-viral-engine-ai-v2"
-main = "src/worker.js"
+main = "worker.js"
 compatibility_date = "2026-12-21"
 
 [assets]
@@ -7,11 +7,7 @@ directory = "./public"
 binding = "ASSETS"
 run_worker_first = ["/api/*"]
 
-# La base D1 sera ajoutee apres sa creation dans Cloudflare.
-# Ne pas reutiliser l'ancienne base de donnees.
-# Exemple a completer avec le nouvel identifiant D1 :
-# [[d1_databases]]
-# binding = "DB"
-# database_name = "ekps-viral-engine-ai-v2-db"
-# database_id = "A_REMPLACER_PAR_LE_NOUVEL_ID"
-# migrations_dir = "migrations"
+[[d1_databases]]
+binding = "DB"
+database_name = "ekps-viral-engine-ai-v2-db"
+database_id = "01ac77c9-13a3-4ad8-8247-fec6d0de578c"
